@@ -1,7 +1,5 @@
 # Banking-Project-Audit-MicroService
 
-
-
 ## 📌 Project Overview
 
 Audit Microservice is an important component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
