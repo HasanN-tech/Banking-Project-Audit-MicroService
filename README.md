@@ -3,7 +3,6 @@
 ## 📌 Project Overview
 
 Audit Microservice is an important component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
-
 It is responsible for maintaining audit records of important banking activities performed across different microservices, including customer management, account operations, financial transactions, and loan processing.
 
 The service uses Apache Kafka for asynchronous, event-driven communication to consume business events from other microservices and maintain a centralized record of banking activities.
