@@ -72,11 +72,9 @@ The application follows a layered architecture with Kafka-based asynchronous eve
                  |
                  v
            Audit Records
-```
 
 ### Microservice Integration
 
-```text
 Customer Service ----\
                       \
 Account Service -------> Kafka Topics
