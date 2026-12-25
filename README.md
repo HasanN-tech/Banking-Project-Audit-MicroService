@@ -1,7 +1,6 @@
 # Banking-Project-Audit-MicroService
 
 ## 📌 Project Overview
-
 Audit Microservice is an important component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
 It is responsible for maintaining audit records of important banking activities performed across different microservices, including customer management, account operations, financial transactions, and loan processing.
 The service uses Apache Kafka for asynchronous, event-driven communication to consume business events from other microservices and maintain a centralized record of banking activities.
@@ -9,7 +8,6 @@ MongoDB is used to store audit records, providing flexible storage for event-bas
 The application follows a layered architecture using Spring Boot, Spring Data MongoDB, Apache Kafka, RESTful APIs, DTOs, and centralized exception handling.
 
 ## 🚀 Features
-
 - Consume banking activity events from Kafka topics.
 - Maintain centralized audit records.
 - Track customer-related activities.
@@ -49,7 +47,6 @@ The application follows a layered architecture using Spring Boot, Spring Data Mo
 
 The application follows a layered architecture with Kafka-based asynchronous event consumption.
 
-```text
        Banking Microservices
                  |
                  v
