@@ -85,11 +85,8 @@ Loan Service ----------> Audit Service
                                |
                                v
                             MongoDB
-```
 
 ## 📂 Package Structure
-
-```text
 com.hasan
     |
     |-- controller
