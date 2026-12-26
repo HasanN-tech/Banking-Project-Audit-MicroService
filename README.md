@@ -139,9 +139,7 @@ Apache Kafka is integrated to receive banking-related events from multiple micro
            Audit History
 
 ### Supported Banking Events
-
 Examples of banking events that can be maintained in the audit system:
-
 - CUSTOMER_CREATED
 - CUSTOMER_UPDATED
 - ACCOUNT_CREATED
@@ -156,12 +154,10 @@ Examples of banking events that can be maintained in the audit system:
 *The actual supported events depend on the Kafka producers, topics, and consumers implemented in the project.*
 
 ## 📋 Audit Record Management
-
 The Audit Service maintains historical records of important banking operations.
 
 Example audit record:
-
-```json
+``json
 {
   "auditId": "AUDIT1001",
   "serviceName": "Transaction Service",
@@ -171,14 +167,10 @@ Example audit record:
   "description": "Fund transfer completed successfully",
   "timestamp": "2026-12-23T10:30:00"
 }
-```
-
 This helps maintain traceability of banking operations across different microservices.
 
 ## ⚙️ Prerequisites
-
 Before running the application, ensure the following are installed:
-
 - JDK 17 or above
 - Maven
 - MongoDB Server
@@ -187,47 +179,33 @@ Before running the application, ensure the following are installed:
 - Postman (for API testing)
 
 ## ▶️ How to Run the Project
-
 ### Step 1: Clone the Repository
-
-```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
 ### Step 2: Navigate to the Project Directory
-
-```bash
+bash
 cd Banking-Project-Audit-MicroService
-```
 
 ### Step 3: Configure MongoDB
-
 Ensure MongoDB is running and configure the connection URI in `application.properties`.
 
 ### Step 4: Configure Kafka
-
 Ensure your Kafka broker is running and configure the bootstrap server:
 
-```properties
+`properties
 spring.kafka.bootstrap-servers=localhost:9092
-```
-
+``
 ### Step 5: Build the Application
-
-```bash
+bash
 mvn clean install
-```
 
 ### Step 6: Run the Application
-
-```bash
+bash
 mvn spring-boot:run
-```
 
 The Audit Microservice will start on the configured application port.
 
 ## 🔗 API Functionalities
-
 Depending on the implemented controllers, the service may expose:
 
 | HTTP Method | Functionality |
@@ -243,11 +221,8 @@ Depending on the implemented controllers, the service may expose:
 *Note: Update endpoint paths according to your actual controller mappings.*
 
 ## 🧪 API Testing
-
 All REST APIs can be tested using Postman.
-
 Test the following scenarios:
-
 - Consuming customer-related Kafka events.
 - Consuming account-related Kafka events.
 - Consuming transaction-related Kafka events.
@@ -260,11 +235,8 @@ Test the following scenarios:
 - Verifying event processing and persistence.
 
 ## ⚠️ Exception Handling
-
 The application implements exception handling to manage audit-related errors consistently.
-
 Examples:
-
 - AuditNotFoundException
 - AuditProcessingException
 - InvalidAuditEventException
@@ -273,9 +245,7 @@ Examples:
 - GlobalExceptionHandler
 
 ## 🎯 Learning Outcomes
-
 Through this project, I gained practical experience in:
-
 - Developing microservices using Spring Boot.
 - Integrating MongoDB using Spring Data MongoDB.
 - Implementing Kafka consumers.
