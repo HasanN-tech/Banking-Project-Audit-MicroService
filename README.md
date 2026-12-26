@@ -107,20 +107,14 @@ com.hasan
 The application uses MongoDB as its primary database for storing audit records and historical banking activities.
 
 Configure the following properties in `application.properties`:
-
-```properties
 spring.data.mongodb.uri=mongodb://localhost:27017/audit_db
-```
 
 **Note:** Update the MongoDB connection URI according to your local configuration.
 
 ## 📨 Apache Kafka Integration
-
 Apache Kafka is integrated to receive banking-related events from multiple microservices and process them asynchronously.
 
 ### Kafka Event Flow
-
-```text
        Transaction Service
                 |
                 v
@@ -143,7 +137,6 @@ Apache Kafka is integrated to receive banking-related events from multiple micro
                 |
                 v
            Audit History
-```
 
 ### Supported Banking Events
 
