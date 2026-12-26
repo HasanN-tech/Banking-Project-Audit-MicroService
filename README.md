@@ -100,12 +100,10 @@ com.hasan
     |-- consumer
     |-- producer
     |-- AuditServiceApplication.java
-```
 
 *Note: Adjust the package structure according to your actual implementation.*
 
 ## 🗄️ MongoDB Configuration
-
 The application uses MongoDB as its primary database for storing audit records and historical banking activities.
 
 Configure the following properties in `application.properties`:
