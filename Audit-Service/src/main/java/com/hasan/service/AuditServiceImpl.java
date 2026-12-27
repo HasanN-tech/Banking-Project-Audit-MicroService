@@ -1,14 +1,11 @@
 package com.hasan.service;
 
 import java.util.List;
-
 import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
-
 import com.hasan.document.AuditLog;
 import com.hasan.repository.AuditRepository;
-
 import lombok.RequiredArgsConstructor;
 
 @Service
