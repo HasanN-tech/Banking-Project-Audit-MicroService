@@ -1,16 +1,13 @@
 package com.hasan.controller;
 
 import java.util.List;
-
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
 import com.hasan.document.AuditLog;
 import com.hasan.service.AuditService;
-
 import lombok.RequiredArgsConstructor;
 
 @RestController
