@@ -265,8 +265,6 @@ Through this project, I gained practical experience in:
 
 Java Backend Developer | Spring Boot | Microservices | MySQL | MongoDB | Apache Kafka
 
-GitHub: [Your GitHub Profile](https://github.com/)
-
 ---
 
 ⭐ If you find this project useful, feel free to star the repository!
